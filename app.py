@@ -1,4 +1,4 @@
-```python
+
 import streamlit as st
 import yfinance as yf
 import pandas as pd
@@ -614,5 +614,4 @@ st.caption(
 st.caption(
     "For educational purposes only. Historical performance and "
     "rule-based indicators do not guarantee future results."
-)
-```
+
