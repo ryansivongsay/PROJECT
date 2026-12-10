@@ -613,5 +613,5 @@ st.caption(
 
 st.caption(
     "For educational purposes only. Historical performance and "
-    "rule-based indicators do not guarantee future results."
+    "rule-based indicators do not guarantee future results." )
 
